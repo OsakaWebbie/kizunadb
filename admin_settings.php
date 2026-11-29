@@ -233,6 +233,8 @@ if (!empty($_POST['ajax'])) {
     $new_userid = trim($_REQUEST['new_userid'] ?? '');
     if ($username === '')   die(json_encode(array('success' => false, 'error' => _('User Name cannot be blank.'))));
     if ($new_userid === '') die(json_encode(array('success' => false, 'error' => _('UserID cannot be blank.'))));
+    if (!preg_match('/^[A-Za-z0-9._-]+$/', $new_userid))
+      die(json_encode(array('success' => false, 'error' => _('UserID may only contain letters A-Z, numbers, periods, hyphens and underscores.'))));
     $lang_in        = $_REQUEST['language'] ?? '';
     $language       = in_array($lang_in, array('en_US', 'ja_JP')) ? $lang_in : 'en_US';
     $admin          = !empty($_REQUEST['admin']) ? 1 : 0;

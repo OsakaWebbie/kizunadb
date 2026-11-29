@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KizunaDB\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-07 21:39+0900\n"
-"PO-Revision-Date: 2026-09-07 21:48+0900\n"
+"POT-Creation-Date: 2026-11-29 18:07+0900\n"
+"PO-Revision-Date: 2026-11-29 18:17+0900\n"
 "Last-Translator: Karen Ellrick <osakawebbie@gmail.com>\n"
 "Language-Team: Karen Ellrick\n"
 "Language: ja\n"
@@ -229,7 +229,7 @@ msgid "Phones"
 msgstr "電話番号"
 
 #: action_list.php:237 action_list.php:416 admin_settings.php:55
-#: admin_settings.php:371 attend_aggregate.php:127 birthday.php:166
+#: admin_settings.php:373 attend_aggregate.php:127 birthday.php:166
 #: donation_list.php:241 edit.php:216 functions.php:545 get_duplicates.php:24
 #: household.php:240 individual.php:382 individual.php:594 individual.php:778
 #: list.php:366 merge_duplicates.php:467 merge_duplicates.php:723
@@ -645,7 +645,7 @@ msgstr "保存"
 msgid "Save as New"
 msgstr "新規として保存"
 
-#: addrprint_edit.php:425 addrprint_edit.php:736 admin_settings.php:395
+#: addrprint_edit.php:425 addrprint_edit.php:736 admin_settings.php:397
 #: db_settings.php:64 db_settings.php:86 db_settings.php:110
 #: db_settings.php:140 labelprint_edit.php:274 labelprint_edit.php:523
 #: merge_duplicates.php:103 merge_duplicates.php:108 merge_duplicates.php:122
@@ -905,7 +905,7 @@ msgstr "「%s」に表示する欄を少なくとも1つ選択してください
 msgid "UserID"
 msgstr "ユーザーID"
 
-#: admin_settings.php:161 admin_settings.php:366 attend_detail.php:180
+#: admin_settings.php:161 admin_settings.php:368 attend_detail.php:180
 #: batch_action.php:132 batch_person_text.php:34 batch_person_xml.php:121
 #: batch_person_xml.php:225 batch_person_xml.php:255 batch_person_xml.php:285
 #: donation_summary.php:126 donation_summary.php:129 overview.php:124
@@ -941,7 +941,7 @@ msgstr "365日"
 msgid "All"
 msgstr "全"
 
-#: admin_settings.php:193 admin_settings.php:534
+#: admin_settings.php:193 admin_settings.php:536
 msgid "Please choose at least one field for quick search."
 msgstr "クイック検索の対象欄を少なくとも1つ選択してください。"
 
@@ -949,7 +949,7 @@ msgstr "クイック検索の対象欄を少なくとも1つ選択してくだ�
 msgid "Quick Search fields updated."
 msgstr "クイック検索の対象欄を更新しました。"
 
-#: admin_settings.php:200 admin_settings.php:316
+#: admin_settings.php:200 admin_settings.php:318
 msgid "Invalid user ID"
 msgstr "無効なユーザーID"
 
@@ -972,39 +972,45 @@ msgstr "前回のログイン：%s"
 msgid "Total: %d"
 msgstr "合計：%d"
 
-#: admin_settings.php:234 admin_settings.php:656
+#: admin_settings.php:234 admin_settings.php:658
 msgid "User Name cannot be blank."
 msgstr "ユーザー名を入力してください。"
 
-#: admin_settings.php:235 admin_settings.php:660
+#: admin_settings.php:235 admin_settings.php:662
 msgid "UserID cannot be blank."
 msgstr "ユーザーIDを入力してください。"
 
-#: admin_settings.php:246 passwordentry.php:46 passwordreset.php:37
+#: admin_settings.php:237
+msgid ""
+"UserID may only contain letters A-Z, numbers, periods, hyphens and "
+"underscores."
+msgstr "ユーザーIDには半角英数字と記号「.」「-」「_」のみ使用できます。"
+
+#: admin_settings.php:248 passwordentry.php:46 passwordreset.php:37
 #: user_settings.php:28
 msgid "Please choose a stronger password (at least \"Fair\")."
 msgstr "もっと強いパスワードを選んでください（最低でも「普通」）。"
 
-#: admin_settings.php:250 admin_settings.php:665
+#: admin_settings.php:252 admin_settings.php:667
 msgid "An email address is required to send a setup link."
 msgstr "セットアップリンクを送信するには、メールアドレスが必要です。"
 
-#: admin_settings.php:254 admin_settings.php:671
+#: admin_settings.php:256 admin_settings.php:673
 msgid "You must enter a password for a new user."
 msgstr "新規ユーザーのために、パスワードの入力は必要です。"
 
-#: admin_settings.php:259 admin_settings.php:281
+#: admin_settings.php:261 admin_settings.php:283
 #, php-format
 msgid "UserID '%s' is already in use by %s. Please choose a different UserID."
 msgstr ""
 "ユーザーID「%s」は、現在ユーザー「%s」に使われています。他のユーザーIDを選ん"
 "でしてください。"
 
-#: admin_settings.php:266
+#: admin_settings.php:268
 msgid "New user added; a setup link was emailed to them."
 msgstr "新規ユーザーを追加し、セットアップリンクをメールで送信しました。"
 
-#: admin_settings.php:267
+#: admin_settings.php:269
 msgid ""
 "New user added, but the setup email failed to send. Check the mail settings "
 "or set a password manually."
@@ -1012,42 +1018,42 @@ msgstr ""
 "新規ユーザーを追加しましたが、セットアップメールの送信に失敗しました。メール"
 "設定を確認するか、手動でパスワードを設定してください。"
 
-#: admin_settings.php:269
+#: admin_settings.php:271
 msgid "New user successfully added."
 msgstr "ユーザーを作成しました。"
 
-#: admin_settings.php:307
+#: admin_settings.php:309
 msgid "User information successfully updated."
 msgstr "ユーザー情報を変更しました。"
 
-#: admin_settings.php:308
+#: admin_settings.php:310
 msgid "User updated; a setup link was emailed to them."
 msgstr "ユーザー情報を更新し、セットアップリンクをメールで送信しました。"
 
-#: admin_settings.php:309
+#: admin_settings.php:311
 msgid ""
 "User updated, but the setup email failed to send. Check the mail settings."
 msgstr ""
 "ユーザー情報を更新しましたが、セットアップメールの送信に失敗しました。メール"
 "設定を確認してください。"
 
-#: admin_settings.php:323
+#: admin_settings.php:325
 msgid "User successfully deleted."
 msgstr "ユーザーを削除しました。"
 
-#: admin_settings.php:325
+#: admin_settings.php:327
 msgid "User not found."
 msgstr "ユーザーが見つかりませんでした。"
 
-#: admin_settings.php:330 admin_settings.php:350 functions.php:191
+#: admin_settings.php:332 admin_settings.php:352 functions.php:191
 msgid "Admin Settings"
 msgstr "管理者設定"
 
-#: admin_settings.php:355
+#: admin_settings.php:357
 msgid "User Management"
 msgstr "ユーザー（ログイン）管理"
 
-#: admin_settings.php:356
+#: admin_settings.php:358
 msgid ""
 "Fill in the information to add a new user.  Or select an existing user to "
 "make changes or delete.NOTE: You cannot see the existing password, but you "
@@ -1057,79 +1063,79 @@ msgstr ""
 "できます。注意：現在のパスワードを表示できないですが、パスワードを忘れたユー"
 "ザーのために新しいパスワードを上書きできます。"
 
-#: admin_settings.php:359
+#: admin_settings.php:361
 msgid "New User..."
 msgstr "新しいユーザー…"
 
-#: admin_settings.php:368
+#: admin_settings.php:370
 msgid "UserID (to log in)"
 msgstr "UserID （ログインする時に使う）"
 
-#: admin_settings.php:370
+#: admin_settings.php:372
 msgid "(max. 16 English characters, no spaces or punctuation)"
 msgstr "（16文字以下、半角英字だけ、スペースや句読点はダメ）"
 
-#: admin_settings.php:373 user_settings.php:57
+#: admin_settings.php:375 user_settings.php:57
 msgid "(used for \"forgot password\" capability)"
 msgstr "（「パスワードをお忘れの方」機能で使用します）"
 
-#: admin_settings.php:374
+#: admin_settings.php:376
 msgid "Language for Interface"
 msgstr "インタフェースの言語"
 
-#: admin_settings.php:375 user_settings.php:53
+#: admin_settings.php:377 user_settings.php:53
 msgid "English"
 msgstr "英語"
 
-#: admin_settings.php:376 user_settings.php:54
+#: admin_settings.php:378 user_settings.php:54
 msgid "Japanese"
 msgstr "日本語"
 
-#: admin_settings.php:378
+#: admin_settings.php:380
 msgid "Admin Privileges"
 msgstr "管理者許可"
 
-#: admin_settings.php:381
+#: admin_settings.php:383
 msgid "Hide Donation Info"
 msgstr "献金情報を隠す"
 
-#: admin_settings.php:383
+#: admin_settings.php:385
 msgid ""
 "Email a setup link (instead of entering a password here; requires Email)"
 msgstr ""
 "セットアップリンクをメールで送る（ここでパスワードを入力する代わり。メールア"
 "ドレスが必要）"
 
-#: admin_settings.php:385 passwordreset.php:100
+#: admin_settings.php:387 passwordreset.php:100
 msgid "New Password"
 msgstr "新しいパスワード"
 
-#: admin_settings.php:387
+#: admin_settings.php:389
 msgid "(leave blank if not changing password)"
 msgstr "（パスワード変更しない場合、空けておいてください。）"
 
-#: admin_settings.php:388 passwordreset.php:101
+#: admin_settings.php:390 passwordreset.php:101
 msgid "New Password again"
 msgstr "新しいパスワード（確認用）"
 
-#: admin_settings.php:392
+#: admin_settings.php:394
 msgid "Dashboard Files"
 msgstr "ダッシュボードファイル"
 
-#: admin_settings.php:394 db_settings.php:85 db_settings.php:109
+#: admin_settings.php:396 db_settings.php:85 db_settings.php:109
 #: db_settings.php:139
 msgid "Add or Update"
 msgstr "作成や変更"
 
-#: admin_settings.php:397 admin_settings.php:477
+#: admin_settings.php:399 admin_settings.php:479
 msgid "Show user overview"
 msgstr "ユーザー概要を表示"
 
-#: admin_settings.php:404
+#: admin_settings.php:406
 msgid "Default Columns"
 msgstr "初期表示の欄"
 
-#: admin_settings.php:405
+#: admin_settings.php:407
 msgid ""
 "Choose which columns each kind of list shows by default. (Users can still "
 "add or remove columns on the fly with each list's column selector.)"
@@ -1137,17 +1143,17 @@ msgstr ""
 "各リストで初期表示する欄を選択してください。（各リストの欄セレクターで、利用"
 "者がその場で欄を追加・削除できます。）"
 
-#: admin_settings.php:424 admin_settings.php:441 admin_settings.php:471
+#: admin_settings.php:426 admin_settings.php:443 admin_settings.php:473
 #: edit.php:250 individual.php:918 individual.php:1065 individual.php:2063
 #: user_settings.php:58
 msgid "Save Changes"
 msgstr "変更を保存"
 
-#: admin_settings.php:430
+#: admin_settings.php:432
 msgid "Quick Search Fields"
 msgstr "クイック検索の対象"
 
-#: admin_settings.php:431
+#: admin_settings.php:433
 msgid ""
 "Choose which fields the Quick Search box looks in. Searching fewer fields "
 "(especially Remarks) makes Quick Search faster."
@@ -1155,61 +1161,61 @@ msgstr ""
 "クイック検索ボックスで検索する欄を選択してください。検索する欄を減らすと（特"
 "に「備考」）、クイック検索が高速になります。"
 
-#: admin_settings.php:447
+#: admin_settings.php:449
 msgid "Miscellaneous Settings"
 msgstr "その他の設定"
 
-#: admin_settings.php:448
+#: admin_settings.php:450
 msgid "Database title"
 msgstr "データベースのタイトル"
 
-#: admin_settings.php:450
+#: admin_settings.php:452
 msgid "(shown in browser tab titles)"
 msgstr "（ブラウザーのタブに表示されます）"
 
-#: admin_settings.php:451
+#: admin_settings.php:453
 msgid "Show ID on person detail page"
 msgstr "個人の詳細ページにIDを表示する"
 
-#: admin_settings.php:453
+#: admin_settings.php:455
 msgid "New users hide donation info by default"
 msgstr "新規ユーザーは初期設定で献金情報を非表示にする"
 
-#: admin_settings.php:454
+#: admin_settings.php:456
 msgid "Default pledge interval"
 msgstr "献金約束の初期周期"
 
-#: admin_settings.php:457 individual.php:1227 individual.php:1272
+#: admin_settings.php:459 individual.php:1227 individual.php:1272
 #: individual.php:1354 individual.php:2226
 msgid "month"
 msgstr "月"
 
-#: admin_settings.php:458 individual.php:1228 individual.php:1272
+#: admin_settings.php:460 individual.php:1228 individual.php:1272
 #: individual.php:1355 individual.php:2225
 msgid "quarter"
 msgstr "四半期"
 
-#: admin_settings.php:459 individual.php:1229 individual.php:1272
+#: admin_settings.php:461 individual.php:1229 individual.php:1272
 #: individual.php:1356 individual.php:2224
 msgid "year"
 msgstr "年"
 
-#: admin_settings.php:460 individual.php:1230 individual.php:1272
+#: admin_settings.php:462 individual.php:1230 individual.php:1272
 #: individual.php:1357 individual.php:2223
 msgid "(one time)"
 msgstr "(一回)"
 
-#: admin_settings.php:469
+#: admin_settings.php:471
 #, php-format
 msgid "Person photos: If width is greater than %1$spx, resize to %2$spx"
 msgstr "個人写真：幅が %1$spx を超える場合、%2$spx に縮小する"
 
-#: admin_settings.php:470
+#: admin_settings.php:472
 #, php-format
 msgid "Household photos: If width is greater than %1$spx, resize to %2$spx"
 msgstr "世帯写真：幅が %1$spx を超える場合、%2$spx に縮小する"
 
-#: admin_settings.php:476 basket.php:10 batch_organization.php:94
+#: admin_settings.php:478 basket.php:10 batch_organization.php:94
 #: batch_organization.php:128 db_settings.php:212 db_settings.php:252
 #: db_settings.php:273 db_settings.php:321 db_settings.php:345
 #: db_settings.php:377 db_settings.php:402 db_settings.php:426
@@ -1221,11 +1227,11 @@ msgstr ""
 "あなたのログインはタイムアウトしました。このページを更新すれば、またログイン"
 "できます。"
 
-#: admin_settings.php:478
+#: admin_settings.php:480
 msgid "Hide user overview"
 msgstr "ユーザー概要を非表示"
 
-#: admin_settings.php:627
+#: admin_settings.php:629
 #, php-format
 msgid "Are you sure you want to delete user \"%1$s\" (UserID: %2$s)?"
 msgstr "ユーザー「%1$s」（ユーザーID：%2$s）を削除してよろしいですか。"
