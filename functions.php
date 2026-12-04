@@ -308,9 +308,14 @@ function footer($nav=0) {
         });
 
         /* QUICK SEARCH */
+        // One kanji or kana is already a meaningful search term; Latin text needs three characters
+        function qsLongEnough(s) {
+          s = s.trim();
+          return s.length >= 3 || /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(s);
+        }
         var timeoutID = null;  //using setTimeout to only send after user pauses typing slightly
         $(".qs-text").keyup(function() {
-          if ($(this).val().length > 2) {
+          if (qsLongEnough($(this).val())) {
             if (timeoutID != null) clearTimeout(timeoutID);
             timeoutID = setTimeout(function() { $.get("ajax_request.php?req=Quicksearch&qs="+encodeURIComponent($(".qs-text").val()), function(data) {
               if (data.alert === "NOSESSION") {
@@ -324,9 +329,9 @@ function footer($nav=0) {
           }
         });
 
-        // Don't submit (run a full list.php search) unless the 3-char minimum is met — matches the live-count threshold above
+        // Don't submit (run a full list.php search) unless the live-count threshold above is met
         $(".qs-text").closest("form").on("submit", function(e) {
-          if ($(this).find(".qs-text").val().trim().length < 3) e.preventDefault();
+          if (!qsLongEnough($(this).find(".qs-text").val())) e.preventDefault();
         });
 
         /* BASKET MANAGEMENT */
